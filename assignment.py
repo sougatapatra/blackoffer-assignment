@@ -115,7 +115,6 @@ def main():
 
             # Extract article text (adjust selectors based on the website's structure)
             article_text = ""
-            # Example: Find all paragraphs within the main article content area
             article_content = soup.find('div', class_='td-post-content tagdiv-type') # Replace with the correct class/id for the article content
             if article_content:
                 paragraphs = article_content.find_all('p')
@@ -158,7 +157,6 @@ def main():
 
     extracted_df['Processed Article Text'] = processed_articles
 
-    # Replace 'your_words_file.txt' with the actual path to your file
 
     neg_words_set = set()
 
